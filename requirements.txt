@@ -1,0 +1,67 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                    🤖 METADATOS_BOT - Dependencias v1.0.0                  ║
+# ║                        Desarrollado por Alvaro Manzo                        ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+#
+# 🚀 INSTALACIÓN RÁPIDA:
+#   pip install -r requirements.txt
+#
+# 🔧 INSTALACIÓN CON ENTORNO VIRTUAL (RECOMENDADO):
+#   python -m venv .venv
+#   source .venv/bin/activate  # En Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🖼️ PROCESAMIENTO DE IMÁGENES Y METADATOS EXIF
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Biblioteca principal para procesamiento de imágenes
+# Soporta: JPEG, PNG, TIFF, HEIC y extracción de EXIF/GPS
+Pillow>=10.0.0
+
+# Biblioteca especializada en metadatos EXIF (fallback robusto)
+# Proporciona compatibilidad extendida con formatos RAW y EXIF complejos
+exifread>=3.0.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🎵 METADATOS DE AUDIO Y VIDEO
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Biblioteca universal para metadatos multimedia
+# Soporta: MP3, MP4, FLAC, OGG, WAV, MOV y más formatos
+mutagen>=1.47.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📄 PROCESAMIENTO DE DOCUMENTOS PDF
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Biblioteca para extracción de metadatos de PDFs
+# Extrae: autor, título, fechas, propiedades del documento
+PyPDF2>=3.0.1
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📊 DOCUMENTOS DE MICROSOFT OFFICE
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Procesamiento de documentos Word (.docx)
+# Extrae: metadatos corporativos, autor, fechas, comentarios
+python-docx>=1.1.0
+
+# Procesamiento de hojas de cálculo Excel (.xlsx)
+# Extrae: propiedades del libro, autor, fechas de creación/modificación
+openpyxl>=3.1.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📋 NOTAS DE COMPATIBILIDAD
+# ═══════════════════════════════════════════════════════════════════════════════
+#
+# ✅ Python 3.8+ requerido
+# ✅ Compatible con Windows, macOS, Linux
+# ✅ Funciona con arquitecturas x86_64 y ARM (Apple Silicon)
+#
+# 🔧 SOLUCIÓN DE PROBLEMAS:
+#   - En Windows: Instalar Visual C++ Build Tools si hay errores de compilación
+#   - En macOS: Instalar Xcode Command Line Tools: xcode-select --install
+#   - En Linux: Instalar python3-dev y build-essential
+#
+# 📚 Más información: https://github.com/Alvaro-Manzo/METADATOS_BOT
